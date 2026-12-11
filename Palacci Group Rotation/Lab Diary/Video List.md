@@ -1,11 +1,13 @@
-# Video List
+>[!note] 
+**SInce I have settings for most of the videos I was able to get Claude to just trawl through my folders and categorise most videos by what they were supposed to be of. This list is AI-generated and as of now not (fully) hand-verified by me**
 
-All Nikon D850 videos in order (DSC numbers = recording order). Folders are relative to `Rotations/Palacci/`; `v&a/` = `videos_and_analysis/`. Dates come from the camera's own timestamps.
+All Nikon D850 videos in order (DSC numbers = recording order). Folders are relative to `Rotations/Palacci/`; `v&a/` = `videos_and_analysis/`. This is a local file storage but should be moved to the group folder eventually. Dates come from the camera's own timestamps. **IMPORTANT: These may be wrong because the camera desyncs.**
+
 Numbers that are not listed are not in the project folder (deleted, or never copied off the card).
 
 > [!info] Geometry files
 > - **Geometry 1**: `calibration_files/camera_calibration.npz` + `camera_geometry.npz` (28 Oct)
-> - **Geometry 3**: `calibration_files/camera_calibration_3.npz` + `camera_geometry_3.npz` (9 Nov), used for everything since. There is no geometry 2 file. A `camera_geometry_4` (30 Nov) was fitted to bumped markers, was wrong, and is not used.
+> - **Geometry 3**: `calibration_files/camera_calibration_3.npz` + `camera_geometry_3.npz` (9 Nov), used for everything since. There is no geometry 2 file. A `camera_geometry_4` (30 Nov) was fitted by the AI to Aruco markers that had been bumped and were in the wrong places. It is not used and cna be ignored.
 
 ## Setup (before Geometry 1)
 

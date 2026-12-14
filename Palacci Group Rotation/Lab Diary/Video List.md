@@ -6,6 +6,7 @@ All Nikon D850 videos in order (DSC numbers = recording order). Folders are rela
 Numbers that are not listed are not in the project folder (deleted, or never copied off the card).
 
 > [!info] Geometry files
+> Geometry files contain the matrices for undistorting the camera and for mapping the camera image to the real world coordinates. They can be produced from 
 > - **Geometry 1**: `calibration_files/camera_calibration.npz` + `camera_geometry.npz` (28 Oct)
 > - **Geometry 3**: `calibration_files/camera_calibration_3.npz` + `camera_geometry_3.npz` (9 Nov), used for everything since. There is no geometry 2 file. A `camera_geometry_4` (30 Nov) was fitted by the AI to Aruco markers that had been bumped and were in the wrong places. It is not used and cna be ignored.
 
